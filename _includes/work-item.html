@@ -1,0 +1,14 @@
+{%- assign w = include.work -%}
+<li class="work-item">
+  <div class="work-title">{{ w.title }}</div>
+  {% if w.authors %}<div>{{ w.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}
+  <div class="work-meta">
+    {%- if include.show_type %}{{ w.type | capitalize }} · {% endif -%}
+    {{ w.venue }} · {{ w.date | date: '%b %Y' }}
+  </div>
+  {% if w.links %}
+    <div class="work-links">
+      {% for l in w.links %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}
+    </div>
+  {% endif %}
+</li>

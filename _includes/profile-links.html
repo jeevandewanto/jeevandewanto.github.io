@@ -1,0 +1,5 @@
+<div class="profile-links">
+  {% for l in site.data.profile.links %}
+    {% if l.url %}<a href="{{ l.url }}"><i class="{{ l.icon }} fa-fw"></i> {{ l.name }}</a>{% endif %}
+  {% endfor %}
+</div>

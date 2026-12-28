@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+{% comment %}
+  The theme's page layout, plus `show_title`, which gives a heading to
+  Categories, Tags and Archives now that they are not sidebar tabs.
+{% endcomment %}
+
+{% include lang.html %}
+
+<article class="px-1">
+  {% if page.layout == 'page' or page.collection == 'tabs' or page.show_title %}
+    {% assign tab_key = page.title | downcase %}
+    {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
+    <h1 class="dynamic-title">
+      {{ title }}
+    </h1>
+    <div class="content">
+      {{ content }}
+    </div>
+  {% else %}
+    {{ content }}
+  {% endif %}
+</article>

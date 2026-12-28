@@ -1,0 +1,24 @@
+# Shown at the top of the Home and CV pages.
+name: Gamaliel Jeevan Dewanto
+role: PhD student in Mechanical Engineering
+lab: Matuttis Laboratory
+institution: The University of Electro-Communications (電気通信大学), Tokyo
+photo: /assets/img/profile.jpg
+
+# Academic profiles. Leave url empty to hide a link.
+links:
+  - name: Google Scholar
+    icon: fas fa-graduation-cap
+    url:
+  - name: ORCID
+    icon: fab fa-orcid
+    url:
+  - name: researchmap
+    icon: fas fa-user
+    url:
+  - name: GitHub
+    icon: fab fa-github
+    url: https://github.com/jeevandewanto
+  - name: LinkedIn
+    icon: fab fa-linkedin
+    url: https://www.linkedin.com/in/gamaliel-jeevan-d-75b425106/

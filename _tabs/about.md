@@ -3,7 +3,7 @@
 layout: page
 title: About Me
 icon: fas fa-info-circle
-order: 4
+order: 5
 ---
 
 ![profilepicture](/assets/img/profile.jpg){: .left width="180" height="225"} 

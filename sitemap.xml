@@ -13,6 +13,22 @@
   <priority>1.00</priority>
 </url>
 <url>
+  <loc>https://jeevandewanto.github.io/research/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://jeevandewanto.github.io/publications/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://jeevandewanto.github.io/cv/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://jeevandewanto.github.io/blog/</loc>
+  <priority>0.80</priority>
+</url>
+<url>
   <loc>https://jeevandewanto.github.io/categories/</loc>
   <lastmod>2025-06-24T15:42:59+00:00</lastmod>
   <priority>0.80</priority>

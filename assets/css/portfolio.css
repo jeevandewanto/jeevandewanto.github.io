@@ -1,0 +1,91 @@
+/* Portfolio pages. Colours come from the theme, so dark mode works too. */
+
+/* Prompts for content still to be written */
+.fill-in {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px dashed #b7791f;
+  border-radius: 0.5rem;
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+.fill-in-inline {
+  display: inline-block;
+  margin: 0;
+  padding: 0 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* Home */
+.portfolio-home section { margin-top: 2.5rem; }
+.portfolio-home h1 { margin: 0 0 0.5rem; font-size: 1.9rem; }
+.portfolio-home h2 { margin: 0; font-size: 1.35rem; }
+.intro {
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+.intro-photo { flex: none; width: 144px; height: 180px; }
+
+/* The theme wraps images on Home in its own frame; make both fill ours. */
+.intro-photo > *,
+.intro-photo img,
+.topic-photo > *,
+.topic-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+.intro-role { margin-bottom: 0.75rem; color: var(--text-muted-color); }
+.profile-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; margin-bottom: 1rem; }
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+/* Research cards */
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+.topic-card { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.topic-photo,
+.topic-figure {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+.topic-photo { display: block; }
+.topic-figure { display: grid; place-items: center; margin: 0; }
+.topic-title { color: var(--heading-color); font-weight: 600; }
+.topic-summary { color: var(--text-muted-color); font-size: 0.95rem; }
+
+/* Publications, talks and posts */
+.work-list, .recent-posts, .cv-list { margin: 0 0 1rem; padding: 0 !important; list-style: none; }
+.work-item, .recent-posts li { margin-bottom: 1.1rem; }
+.work-title { color: var(--heading-color); font-weight: 600; }
+.work-meta { color: var(--text-muted-color); font-size: 0.925rem; }
+.work-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.925rem; }
+.recent-posts li { display: flex; flex-wrap: wrap; gap: 0 1rem; justify-content: space-between; }
+.blog-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+
+/* CV */
+.cv-list li { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; margin-bottom: 1rem; }
+.cv-period { color: var(--text-muted-color); }
+
+@media (max-width: 575px) {
+  .intro { gap: 1rem; align-items: flex-start; }
+  .intro-photo { width: 96px; height: 120px; }
+  .portfolio-home h1 { font-size: 1.5rem; }
+  .cv-list li { grid-template-columns: 1fr; gap: 0.15rem; }
+}

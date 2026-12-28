@@ -1,0 +1,26 @@
+# Content of the CV page. This file is public: leave out your home address,
+# phone number and birth date. A field left empty shows up as a prompt.
+
+# Path to a PDF, e.g. /assets/pdf/cv.pdf. The download button appears once it is set.
+pdf:
+
+education:
+  - degree: PhD, Mechanical Engineering
+    institution: The University of Electro-Communications, Tokyo
+    period:
+  - degree: Master's, Civil Engineering
+    institution:
+    period:
+  - degree: Bachelor's, Civil Engineering
+    institution:
+    period:
+
+awards:
+  - title: MEXT Scholarship
+    period:
+
+# Example:
+# skills:
+#   - { group: Programming, items: "..." }
+#   - { group: Languages, items: "..." }
+skills:

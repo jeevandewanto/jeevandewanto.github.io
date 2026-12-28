@@ -1,0 +1,9 @@
+{%- comment -%}
+  A visible prompt for content that still has to be written.
+  Usage: include fill-in.html text="..." (add inline=true inside a line)
+{%- endcomment -%}
+{%- if include.inline -%}
+<span class="fill-in fill-in-inline">{{ include.text }}</span>
+{%- else -%}
+<div class="fill-in"><strong>To do:</strong> {{ include.text }}</div>
+{%- endif -%}

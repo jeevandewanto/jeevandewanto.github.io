@@ -1,0 +1,24 @@
+# Publications and talks. Add an entry here and it appears on the
+# "Publications & Talks" page; the newest ones also appear on Home.
+#
+# type: journal | conference | preprint | thesis | talk | poster
+# date: YYYY-MM-DD (use the first day of the event, or the publication date)
+#
+# Template (delete the lines you don't need):
+#
+# - type: journal
+#   date: 2026-01-31
+#   title: "Paper title"
+#   authors: "**G. J. Dewanto**, A. Coauthor"   # ** makes your name bold
+#   venue: "Journal name, volume, pages"
+#   links:
+#     - { name: DOI, url: "https://doi.org/..." }
+#     - { name: PDF, url: "/assets/pdf/paper.pdf" }
+
+- type: talk
+  date: 2025-02-21
+  title: "Micromechanical Simulation of Soil Liquefaction using Discrete and Finite Elements"
+  venue: "1st Geomechanics Alliance in Asia (GAIA) workshop, Atami, Japan"
+  links:
+    - { name: Event, url: "https://www.kz.tsukuba.ac.jp/~tmatsu/GAIA_homepage/index.html" }
+    - { name: Blog post, url: "/posts/GAIA2025/" }

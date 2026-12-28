@@ -1,0 +1,77 @@
+---
+layout: default
+---
+
+{% comment %} Portfolio home page. Replaces the theme's post list, which is now at /blog/. {% endcomment %}
+
+{% assign p = site.data.profile %}
+
+<article class="portfolio-home px-1">
+  <header class="intro">
+    <div class="intro-photo">
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="180" height="225">
+    </div>
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="intro-role">{{ p.role }}<br>{{ p.lab }}, {{ p.institution }}</p>
+      {% include profile-links.html %}
+    </div>
+  </header>
+
+  <div class="content">{{ content }}</div>
+
+  <section>
+    <div class="section-head">
+      <h2>Research</h2>
+      <a href="{{ '/research/' | relative_url }}">All research</a>
+    </div>
+    <div class="topic-grid">
+      {% assign topics = site.research | sort: 'order' %}
+      {% for t in topics limit: 3 %}
+        <a class="topic-card" href="{{ '/research/' | relative_url }}#{{ t.slug }}">
+          {% if t.image %}
+            <span class="topic-photo">
+              <img src="{{ t.image | relative_url }}" alt="{{ t.image_alt | default: t.title }}">
+            </span>
+          {% else %}
+            <span class="fill-in topic-figure">Figure</span>
+          {% endif %}
+          <span class="topic-title">{{ t.title }}</span>
+          {% if t.summary %}
+            <span class="topic-summary">{{ t.summary }}</span>
+          {% else %}
+            {% include fill-in.html inline=true text="One-sentence summary" %}
+          {% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Latest work</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications and talks</a>
+    </div>
+    <ul class="work-list">
+      {% assign works = site.data.works | sort: 'date' | reverse %}
+      {% for w in works limit: 3 %}
+        {% include work-item.html work=w show_type=true %}
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>From the blog</h2>
+      <a href="{{ '/blog/' | relative_url }}">All posts</a>
+    </div>
+    <ul class="recent-posts">
+      {% for post in site.posts limit: 3 %}
+        <li>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span class="work-meta">{{ post.date | date: '%b %-d, %Y' }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</article>
