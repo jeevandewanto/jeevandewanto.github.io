@@ -117,3 +117,9 @@ main .page-content h3.work-year {
 
 /* The theme's # link beside headings, always visible on touch screens */
 main .anchor { display: none; }
+
+/* Line spacing: tighter than the theme's 1.75, tightest in lists of works and CV entries */
+main .content, .portfolio-home { line-height: 1.6; }
+main .page-content p, main .page-content li, .portfolio-home p { line-height: 1.6; }
+.work-item, main .page-content .work-item, .cv-entry, main .page-content .cv-entry li { line-height: 1.45; }
+.work-title, .cv-title { margin-bottom: 0.15rem; }
