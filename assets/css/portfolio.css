@@ -92,3 +92,28 @@
 
 /* Square logo in the sidebar; the theme makes it a circle */
 #sidebar #avatar { border-radius: 8.6% !important; }
+
+/* Headings: sections are large and bold with a line below; years are small labels */
+main .page-content h2 {
+  margin: 3.25rem 0 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid color-mix(in srgb, var(--text-muted-color) 40%, transparent);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+main .page-content > h2:first-child { margin-top: 1.5rem; }
+main .page-content h3 { font-size: 1.25rem; font-weight: 700; }
+main .page-content h3.work-year {
+  margin: 1.75rem 0 0.75rem;
+  color: var(--link-color);
+  font-size: 1.15rem;
+}
+.page-content .work-list {
+  padding-left: 1rem !important;
+  border-left: 2px solid color-mix(in srgb, var(--text-muted-color) 40%, transparent);
+}
+.page-content .work-item:last-child { margin-bottom: 0; }
+.portfolio-home h2 { font-weight: 700; }
+
+/* The theme's # link beside headings, always visible on touch screens */
+main .anchor { display: none; }

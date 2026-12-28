@@ -20,7 +20,7 @@ order: 2
 {% endif %}
 {% assign years = works | where_exp: "w", "w.status == nil" | group_by_exp: "w", "w.date | date: '%Y'" %}
 {% for y in years %}
-<h3 id="{{ kv[0] }}-{{ y.name }}">{{ y.name }}</h3>
+<h3 class="work-year" id="{{ kv[0] }}-{{ y.name }}">{{ y.name }}</h3>
 <ul class="work-list">
 {% for w in y.items %}{% include work-item.html work=w %}{% endfor %}
 </ul>
