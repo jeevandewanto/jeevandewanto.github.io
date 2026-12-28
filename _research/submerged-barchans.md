@@ -1,9 +1,9 @@
 ---
-title: Sediment transport and barchan dunes
-order: 2
+title: Submerged barchan dunes
+order: 3
 # One sentence for the card on Home.
 summary:
-# Optional figure for the card on Home, e.g. /assets/img/research/sediment-transport.jpg
+# Optional figure for the card on Home, e.g. /assets/img/research/submerged-barchans.jpg
 image:
 image_alt:
 ---
@@ -14,4 +14,4 @@ image_alt:
 
 {% include fill-in.html text="add a figure or video with a one-line caption." %}
 
-{% include fill-in.html text="write what you have found so far, with links to related papers." %}
+{% include fill-in.html text="write what you have found so far." %}

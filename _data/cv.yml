@@ -4,16 +4,29 @@
 # Path to a PDF, e.g. /assets/pdf/cv.pdf. The download button appears once it is set.
 pdf:
 
+interests:
+  - Solid-liquid multiphase flow
+  - Multiphase flow
+  - CFD-DEM
+  - Discrete element method (DEM)
+  - Finite element method (FEM)
+  - Computational fluid dynamics (CFD)
+
 education:
-  - degree: PhD, Mechanical Engineering
-    institution: The University of Electro-Communications, Tokyo
-    period:
-  - degree: Master's, Civil Engineering
-    institution:
-    period:
+  - degree: PhD, Mechanical and Intelligent Systems Engineering
+    institution: The University of Electro-Communications, Tokyo, Japan
+    period: 2024 – present
+  - degree: Master of Civil Engineering
+    institution: Tarumanagara University, Indonesia
+    period: 2022 – 2024
   - degree: Bachelor's, Civil Engineering
-    institution:
-    period:
+    institution: Universitas Pelita Harapan, Indonesia
+    period: 2016 – 2020
+
+teaching:
+  - title: Fluid Mechanics (tutorial class)
+    institution: Universitas Pelita Harapan
+    period: Aug 2020 – Jul 2024
 
 awards:
   - title: MEXT Scholarship

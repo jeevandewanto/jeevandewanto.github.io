@@ -1,24 +1,105 @@
 # Publications and talks. Add an entry here and it appears on the
 # "Publications & Talks" page; the newest ones also appear on Home.
+# Last synced with https://researchmap.jp/dewanto on 2026-12-28.
 #
-# type: journal | conference | preprint | thesis | talk | poster
-# date: YYYY-MM-DD (use the first day of the event, or the publication date)
+# type:  journal | conference | preprint | thesis | talk | poster
+# date:  YYYY-MM-DD. Papers show only the year, so use YYYY-01-01 if you
+#        don't know the exact date. Talks and posters show month and year.
+# topic: optional file name from _research/ (without .md); lists the entry
+#        under that topic on the Research page.
 #
 # Template (delete the lines you don't need):
 #
 # - type: journal
 #   date: 2026-01-31
+#   topic: particle-laden-flow
 #   title: "Paper title"
-#   authors: "**G. J. Dewanto**, A. Coauthor"   # ** makes your name bold
+#   authors: "**Gamaliel Jeevan Dewanto**, A. Coauthor"   # ** makes your name bold
 #   venue: "Journal name, volume, pages"
 #   links:
 #     - { name: DOI, url: "https://doi.org/..." }
 #     - { name: PDF, url: "/assets/pdf/paper.pdf" }
 
+# --- Papers ---
+- type: conference
+  date: 2025-01-01
+  topic: particle-laden-flow
+  title: "From the micromechanics of Darcy's law to particle-laden flows in porous media"
+  authors: "**Gamaliel Jeevan Dewanto**, Jack Widjajakusuma, Hans-Georg Matuttis"
+  venue: "Powders & Grains 2025, EPJ Web of Conferences 340, 08008"
+  links:
+    - { name: DOI, url: "https://doi.org/10.1051/epjconf/202534008008" }
+
+- type: conference
+  date: 2023-01-01
+  title: "Simulation of incompressible viscous flow using finite element method"
+  authors: "**Gamaliel Dewanto**, Wati Pranoto, Jack Widjajakusuma, Hans-Georg Matuttis"
+  venue: "E3S Web of Conferences 429, 02012"
+  links:
+    - { name: DOI, url: "https://doi.org/10.1051/e3sconf/202342902012" }
+
+# --- Talks and posters ---
+
 - type: talk
-  date: 2025-02-21
+  date: 2026-11-25
+  topic: particle-laden-flow
+  title: "FEM-DEM simulations of particle-laden flow: a closer look at the fluid-particle coupling"
+  authors: "**Gamaliel Jeevan Dewanto**, Ayumu Ebuchi, Hans-Georg Matuttis"
+  venue: "Geomechanics / Granular Mechanics Winter Symposium 2026, TUMSAT, Tokyo, Japan"
+  links:
+    - { name: Abstract, url: "https://researchmap.jp/dewanto/presentations/55617577" }
+
+- type: talk
+  date: 2026-06-15
+  topic: particle-laden-flow
+  title: "FEM-DEM simulations for the micromechanics of particle-laden flow"
+  authors: "**Gamaliel Jeevan Dewanto**, Hans-Georg Matuttis"
+  venue: "Geomechanics / Granular Mechanics Summer Symposium 2026, TUMSAT, Tokyo, Japan"
+  links:
+    - { name: Abstract, url: "https://researchmap.jp/dewanto/presentations/55617552" }
+
+- type: talk
+  date: 2026-05-12
+  topic: particle-laden-flow
+  title: "Coupled DEM-FEM for 2D Micromechanical Simulation of Particle-laden Flow Through Porous Medium"
+  authors: "**Gamaliel Jeevan Dewanto**, Jack Widjajakusuma, Hans-Georg Matuttis"
+  venue: "10th World Congress on Particle Technology (WCPT10), Osaka, Japan"
+  links:
+    - { name: Abstract, url: "https://researchmap.jp/dewanto/presentations/55617529" }
+
+- type: talk
+  date: 2025-12-10
+  topic: particle-laden-flow
+  title: "From the micromechanics of Darcy's law to particle-laden flows in porous media"
+  authors: "**Gamaliel Jeevan Dewanto**, Jack Widjajakusuma, Hans-Georg Matuttis"
+  venue: "Powders & Grains 2025, Candolim, India"
+  links:
+    - { name: Preprint, url: "https://researchmap.jp/dewanto/presentations/55617447" }
+
+- type: talk
+  date: 2025-09-29
+  topic: soil-liquefaction
+  title: "Micromechanical Simulation of Liquefaction using 2D Solid-DEM and Liquid-FEM Coupling with Body-fitted Mesh"
+  authors: "**Gamaliel Jeevan Dewanto**, Kanata Yamashita, Hans-Georg Matuttis"
+  venue: "International Conference on Computational Methods (ICCM2025), Hangzhou, China"
+  links:
+    - { name: Abstract, url: "https://researchmap.jp/dewanto/presentations/55617389" }
+
+- type: poster
+  date: 2025-07-01
+  topic: submerged-barchans
+  title: "Stabilizing Coupled FEM-DEM Simulations of Submerged Barchans with an Improved Choice of Boundary Conditions"
+  authors: "**Gamaliel Jeevan Dewanto**, Pawel Derren, Hans-Georg Matuttis"
+  venue: "10th International Conference on Discrete Element Methods (DEM10), Himeji, Japan"
+  links:
+    - { name: Poster, url: "https://researchmap.jp/dewanto/presentations/55617267" }
+
+- type: talk
+  date: 2025-02-23
+  topic: soil-liquefaction
   title: "Micromechanical Simulation of Soil Liquefaction using Discrete and Finite Elements"
-  venue: "1st Geomechanics Alliance in Asia (GAIA) workshop, Atami, Japan"
+  authors: "**Gamaliel Jeevan Dewanto**, Kanata Yamashita, Hans-Georg Matuttis"
+  venue: "Geomechanics Alliance in Asia (GAIA) workshop, Atami, Japan"
   links:
     - { name: Event, url: "https://www.kz.tsukuba.ac.jp/~tmatsu/GAIA_homepage/index.html" }
     - { name: Blog post, url: "/posts/GAIA2025/" }

@@ -12,10 +12,10 @@ links:
     url:
   - name: ORCID
     icon: fab fa-orcid
-    url:
+    url: https://orcid.org/0009-0001-9087-630X
   - name: researchmap
     icon: fas fa-user
-    url:
+    url: https://researchmap.jp/dewanto?lang=en
   - name: GitHub
     icon: fab fa-github
     url: https://github.com/jeevandewanto

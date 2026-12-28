@@ -1,6 +1,6 @@
 ---
 title: Soil liquefaction
-order: 1
+order: 2
 # One sentence for the card on Home.
 summary:
 # Optional figure for the card on Home, e.g. /assets/img/research/soil-liquefaction.jpg
@@ -14,4 +14,4 @@ image_alt:
 
 {% include fill-in.html text="add a figure or video with a one-line caption." %}
 
-{% include fill-in.html text="write what you have found so far, with links to related papers." %}
+{% include fill-in.html text="write what you have found so far." %}

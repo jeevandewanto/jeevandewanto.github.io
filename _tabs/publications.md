@@ -21,5 +21,3 @@ order: 2
 {% endfor %}
 {% endif %}
 {% endfor %}
-
-{% include fill-in.html text="add your papers, posters and other talks in _data/works.yml, then delete this prompt." %}
