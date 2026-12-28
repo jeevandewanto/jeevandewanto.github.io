@@ -71,7 +71,7 @@
 .topic-summary { color: var(--text-muted-color); font-size: 0.95rem; }
 
 /* Publications, talks and posts */
-.work-list, .recent-posts, .cv-list { margin: 0 0 1rem; padding: 0 !important; list-style: none; }
+.work-list, .recent-posts { margin: 0 0 1rem; padding: 0 !important; list-style: none; }
 .work-item, .recent-posts li { margin-bottom: 1.1rem; }
 .work-title { color: var(--heading-color); font-weight: 600; }
 .work-meta { color: var(--text-muted-color); font-size: 0.925rem; }
@@ -80,12 +80,12 @@
 .blog-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 
 /* CV */
-.cv-list li { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; margin-bottom: 1rem; }
-.cv-period { color: var(--text-muted-color); }
+.cv-entry { margin-bottom: 1.25rem; }
+.cv-entry ul { margin: 0.35rem 0 0; }
+.cv-title { color: var(--heading-color); font-weight: 600; }
 
 @media (max-width: 575px) {
   .intro { gap: 1rem; align-items: flex-start; }
   .intro-photo { width: 96px; height: 120px; }
   .portfolio-home h1 { font-size: 1.5rem; }
-  .cv-list li { grid-template-columns: 1fr; gap: 0.15rem; }
 }

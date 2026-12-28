@@ -4,7 +4,7 @@
   {% if w.authors %}<div>{{ w.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}
   <div class="work-meta">
     {%- if include.show_type %}{{ w.type | capitalize }} · {% endif -%}
-    {{ w.venue }} · {% if w.type == 'talk' or w.type == 'poster' %}{{ w.date | date: '%b %Y' }}{% else %}{{ w.date | date: '%Y' }}{% endif %}
+    {{ w.venue }} · {% if w.status %}{{ w.status }}{% elsif w.type == 'talk' or w.type == 'poster' %}{{ w.date | date: '%b %Y' }}{% else %}{{ w.date | date: '%Y' }}{% endif %}
   </div>
   {% if w.links %}
     <div class="work-links">

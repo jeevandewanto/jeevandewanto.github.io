@@ -13,7 +13,7 @@ layout: default
     </div>
     <div>
       <h1>{{ p.name }}</h1>
-      <p class="intro-role">{{ p.role }}<br>{{ p.lab }}, {{ p.institution }}</p>
+      <p class="intro-role">{{ p.role }}<br>{% if p.lab_url %}<a href="{{ p.lab_url }}">{{ p.lab }}</a>{% else %}{{ p.lab }}{% endif %}, {{ p.institution }}</p>
       {% include profile-links.html %}
     </div>
   </header>

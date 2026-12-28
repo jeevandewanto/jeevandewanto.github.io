@@ -1,39 +1,123 @@
 # Content of the CV page. This file is public: leave out your home address,
-# phone number and birth date. A field left empty shows up as a prompt.
+# phone number and birth date.
+# Last synced with the CV of 21 December 2026.
 
-# Path to a PDF, e.g. /assets/pdf/cv.pdf. The download button appears once it is set.
+# Path to a public PDF (without your phone number), e.g. /assets/pdf/cv.pdf.
+# The download button appears once it is set.
 pdf:
 
-interests:
-  - Solid-liquid multiphase flow
-  - Multiphase flow
+profile:
+  - "Computational fluid dynamics (CFD), specializing in particle-resolved direct numerical simulation (PR-DNS) of particle-laden flow. Actively develops a coupled simulation framework in the Matuttis Laboratory: the finite element method (FEM) for the fluid, on a body-fitted mesh regenerated every time step, and the discrete element method (DEM) for polygonal, non-spherical particles. Particle shapes are captured explicitly, and the particles act as moving boundaries of the fluid. Fluid forces on each particle are computed directly from the Navier–Stokes equations, so no empirical drag laws or lubrication models are needed, even when particles are in contact. The current code is two-dimensional, and an extension to 3D is planned."
+  - "Applications include solid-liquid multiphase flows such as particulate filtration, sedimentation, soil liquefaction and bacterial transport."
+  - "Background in civil engineering, with four years as university teaching staff in Indonesia, including soil mechanics lab testing and structural analysis for industry clients."
+
+keywords:
+  - computational fluid dynamics (CFD)
+  - particle-laden flow
+  - particle-resolved DNS
+  - finite element method (FEM)
+  - discrete element method (DEM)
   - CFD-DEM
-  - Discrete element method (DEM)
-  - Finite element method (FEM)
-  - Computational fluid dynamics (CFD)
+  - fluid–particle coupling
+  - body-fitted mesh
+  - granular mechanics
+  - soil mechanics
 
-education:
-  - degree: PhD, Mechanical and Intelligent Systems Engineering
-    institution: The University of Electro-Communications, Tokyo, Japan
-    period: 2024 – present
-  - degree: Master of Civil Engineering
-    institution: Tarumanagara University, Indonesia
-    period: 2022 – 2024
-  - degree: Bachelor's, Civil Engineering
-    institution: Universitas Pelita Harapan, Indonesia
-    period: 2016 – 2020
+# Each section has entries with: title, place, period, text, details (a list).
+# Leave out what an entry doesn't need.
+sections:
+  - title: Education
+    entries:
+      - title: PhD, Mechanical and Intelligent Systems Engineering
+        place: The University of Electro-Communications, Tokyo
+        period: Oct 2024 – Sep 2027, expected
+        text: "Matuttis Laboratory. Supervisor: Prof. Hans-Georg Matuttis."
+      - title: Master of Engineering (M.T.), Civil Engineering
+        place: Universitas Tarumanagara, Indonesia
+        period: Aug 2022 – Feb 2024
+        text: "Research focus: fluid engineering."
+      - title: Bachelor of Engineering (S.T.), Civil Engineering
+        place: Universitas Pelita Harapan, Indonesia
+        period: Aug 2016 – Feb 2020
+        text: "Focus: structural dynamics, geomechanics and fluid engineering."
 
-teaching:
-  - title: Fluid Mechanics (tutorial class)
-    institution: Universitas Pelita Harapan
-    period: Aug 2020 – Jul 2024
+  - title: Research experience
+    entries:
+      - title: Doctoral student
+        place: Matuttis Laboratory, UEC
+        period: Oct 2024 – present
+        text: "Develop the laboratory's FEM-DEM code in MATLAB, a fully resolved CFD-DEM method: incompressible FEM fluid on a body-fitted mesh, with polygonal particles acting as moving boundaries of the fluid."
+        details:
+          - "Improved the pressure boundary condition of the FEM flow solver, so that simulations no longer fail when vortices reach the outlet."
+          - "Validating the flow solver against published results for flow past an inclined flat plate."
+          - "Simulated particulate and bacterial transport through complex geometries, such as porous media, designed for comparison with microfluidic experiments."
+          - "Simulated soil liquefaction, visualizing the evolving inter-particle force network."
+          - "Simulated the sedimentation of elliptical particles."
+          - "Analyzed the added-mass instability of partitioned fluid–solid coupling for different particle densities, and implemented an iterated coupling scheme to counter it."
+          - "Extended the laboratory's static friction model to rotational friction. Coulomb friction between polygonal particles is solved as a differential-algebraic equation (DAE) system, so resting contacts stay put instead of drifting."
+      - title: Laboratory responsibilities
+        details:
+          - "Day-to-day research mentor for the lab’s master’s students: daily consultation and discussion, alongside the supervisor’s weekly meetings."
+          - "Maintain the lab’s simulation code: version control and code integrity."
+          - "Day-to-day laboratory management."
+          - "Organizer of the weekly international research seminar."
 
-awards:
-  - title: MEXT Scholarship
-    period:
+  - title: Professional experience
+    entries:
+      - title: Full-time Assistant Lecturer
+        place: Faculty of Science and Technology, Universitas Pelita Harapan, Indonesia
+        period: Aug 2020 – Jul 2024
+        details:
+          - "Full-time faculty staff role covering teaching, accreditation work and laboratory services (teaching and accreditation details under Teaching and Academic Service)."
+          - "Junior engineer in the faculty's laboratory, serving external clients: structural analysis, plus soil and materials testing (triaxial, direct shear, cone penetration test (CPT/sondir), concrete compression)."
+      - title: Freelance Structural Designer (part-time)
+        place: Contract work for an independent architectural practice, Jakarta, Indonesia
+        period: 2020 – 2021
+        details:
+          - "Structural design of two landed houses, based on the architect's drawings."
+          - "Modeled the structures in SAP2000, running standard load and earthquake-response analyses."
+          - "Produced the final structural drawings and specifications."
 
-# Example:
-# skills:
-#   - { group: Programming, items: "..." }
-#   - { group: Languages, items: "..." }
-skills:
+  - title: Teaching and academic service
+    entries:
+      - title: Teaching Assistant, Technical English
+        place: The University of Electro-Communications
+        period: Apr 2025 – present
+        details:
+          - "Undergraduate technical English course (技術英語): managed the online learning management system, including assignments, exercises and TOEIC tests; reported student progress to the teachers; co-wrote English technical-terms textbooks for Japanese students, an ICT edition in use and an engineering edition in progress."
+          - "Graduate technical English course (大学院技術英語), Mechanical and Intelligent Systems Engineering, spring semesters 2025 and 2026: guided students in class as they built technical vocabulary, wrote abstracts and presented their own research in English."
+      - title: Assistant Lecturer
+        place: Faculty of Science and Technology, Universitas Pelita Harapan
+        period: Aug 2020 – Jul 2024
+        details:
+          - "Taught tutorial classes for undergraduate engineering courses (Fluid Mechanics, Structural Statics, Structural Dynamics, Calculus and Statistics)."
+          - "Quality Control Officer, Civil Engineering Study Program (2022 – 2024): kept the program's activity records complete for national accreditation reviews."
+          - "Wrote proposals and reports for internally funded university research projects."
+          - "Co-coordinated the department's annual community service program, including building a public toilet for a village."
+
+  - title: Editorial and peer review
+    entries:
+      - title: Editor
+        place: "FaST – Jurnal Sains dan Teknologi (Journal of Science and Technology), Faculty of Science and Technology, Universitas Pelita Harapan"
+        period: 2025 – present
+
+  - title: Scholarships and awards
+    entries:
+      - title: MEXT Japanese Government Scholarship
+        place: UEC International Special Program (AiQuSci)
+        period: Oct 2024 – Sep 2027
+      - title: Yayasan Pendidikan Pelita Harapan (YPPH) Achievement Scholarship
+        place: Fully funded undergraduate scholarship, Universitas Pelita Harapan
+        period: Aug 2016 – Feb 2020
+        text: Held until graduation, completed in three and a half years
+
+  - title: Skills
+    entries:
+      - title: Numerical methods
+        text: "FEM for incompressible flow (Taylor–Hood P2+/P1 elements, inf-sup stability); DEM with polygonal particles and non-smooth DAE friction; partitioned and iterated fluid–particle coupling"
+      - title: Programming and software
+        text: "MATLAB (advanced; large research code base), Python (numerical library development), OpenFOAM and FEniCSx (basic familiarity), SAP2000 (structural analysis), Git, Linux (Ubuntu), LaTeX, AI-assisted coding (Claude)"
+      - title: Experimental
+        text: "Soil and materials testing: triaxial, direct shear, cone penetration test (CPT/sondir), concrete compression"
+      - title: Languages
+        text: "Indonesian (native); English (IELTS 7.5 band); Japanese (around JLPT N3 level, used daily in the laboratory; JLPT N2 planned July 2027)"

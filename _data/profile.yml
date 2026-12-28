@@ -1,7 +1,8 @@
 # Shown at the top of the Home and CV pages.
 name: Gamaliel Jeevan Dewanto
-role: PhD student in Mechanical Engineering
+role: PhD student, Mechanical and Intelligent Systems Engineering
 lab: Matuttis Laboratory
+lab_url: https://www2.matuttis.mce.uec.ac.jp/
 institution: The University of Electro-Communications (電気通信大学), Tokyo
 photo: /assets/img/profile.jpg
 
@@ -9,7 +10,7 @@ photo: /assets/img/profile.jpg
 links:
   - name: Google Scholar
     icon: fas fa-graduation-cap
-    url:
+    url: https://scholar.google.com/citations?hl=en&user=k69YLiEAAAAJ
   - name: ORCID
     icon: fab fa-orcid
     url: https://orcid.org/0009-0001-9087-630X

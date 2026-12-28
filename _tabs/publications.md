@@ -12,7 +12,13 @@ order: 2
 {% assign works = site.data.works | where: "type", kv[0] | sort: "date" | reverse %}
 {% if works.size > 0 %}
 <h2 id="{{ kv[0] }}">{{ kv[1] }}</h2>
-{% assign years = works | group_by_exp: "w", "w.date | date: '%Y'" %}
+{% assign pending = works | where_exp: "w", "w.status" %}
+{% if pending.size > 0 %}
+<ul class="work-list">
+{% for w in pending %}{% include work-item.html work=w %}{% endfor %}
+</ul>
+{% endif %}
+{% assign years = works | where_exp: "w", "w.status == nil" | group_by_exp: "w", "w.date | date: '%Y'" %}
 {% for y in years %}
 <h3 id="{{ kv[0] }}-{{ y.name }}">{{ y.name }}</h3>
 <ul class="work-list">

@@ -1,7 +1,8 @@
 ---
 layout: home
-# Everything below the second --- is your introduction. Replace the prompt with
-# 2-3 sentences of your own. The name and affiliation come from _data/profile.yml.
+# Everything below the second --- is your introduction. The name and affiliation come from _data/profile.yml.
 ---
 
-{% include fill-in.html text="write 2–3 sentences: who you are, what you study, and why it matters." %}
+Computational fluid dynamics (CFD), specializing in particle-resolved direct numerical simulation (PR-DNS) of particle-laden flow. Applications include solid-liquid multiphase flows such as particulate filtration, sedimentation, soil liquefaction and bacterial transport.
+
+Background in civil engineering, with four years as university teaching staff in Indonesia, including soil mechanics lab testing and structural analysis for industry clients.

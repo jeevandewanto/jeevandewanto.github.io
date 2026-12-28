@@ -1,10 +1,13 @@
 # Publications and talks. Add an entry here and it appears on the
 # "Publications & Talks" page; the newest ones also appear on Home.
-# Last synced with https://researchmap.jp/dewanto on 2026-12-28.
+# Last synced with https://researchmap.jp/dewanto on 2026-12-28 and the CV
+# of 21 December 2026.
 #
 # type:  journal | conference | preprint | thesis | talk | poster
 # date:  YYYY-MM-DD. Papers show only the year, so use YYYY-01-01 if you
 #        don't know the exact date. Talks and posters show month and year.
+# status: optional, e.g. "accepted, in press"; replaces the year until the
+#        paper is published.
 # topic: optional file name from _research/ (without .md); lists the entry
 #        under that topic on the Research page.
 #
@@ -21,6 +24,14 @@
 #     - { name: PDF, url: "/assets/pdf/paper.pdf" }
 
 # --- Papers ---
+
+- type: journal
+  date: 2026-12-21
+  status: "accepted, in press"
+  topic: particle-laden-flow
+  title: "Fully Resolved Simulation of Particle-Laden Flow Through Porous Media with Body-fitted Fluid Mesh Using FEM-DEM"
+  authors: "**Gamaliel Jeevan Dewanto**, Jack Widjajakusuma, Hans-Georg Matuttis"
+  venue: "Civil Engineering Journal"
 - type: conference
   date: 2025-01-01
   topic: particle-laden-flow
