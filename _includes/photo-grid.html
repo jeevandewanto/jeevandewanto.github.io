@@ -1,6 +1,6 @@
 {% comment %} The line break after "<img" keeps the theme from adding its own link classes. {% endcomment %}
 <p class="photo-note">
-  Feel free to use these photos. Please credit {{ site.social.name }} (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).
+  Feel free to use these photos for non-commercial purposes. Please credit {{ site.social.name }} (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>).
 </p>
 <div class="photo-grid">
   {% for p in site.data.photos %}
@@ -9,7 +9,7 @@
         <img
           src="{{ '/assets/img/photos/small/' | append: p.file | relative_url }}" alt="{{ p.alt }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy">
       </a>
-      <figcaption>{{ p.place }}{% if p.note %} ({{ p.note }}){% endif %}</figcaption>
+      <figcaption>{{ p.place }}</figcaption>
     </figure>
   {% endfor %}
 </div>
