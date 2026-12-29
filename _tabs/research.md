@@ -2,6 +2,7 @@
 layout: page
 title: Research
 icon: fas fa-flask
+header: research.jpg
 order: 1
 # Each topic is a file in _research/. Add, rename or delete files there.
 ---

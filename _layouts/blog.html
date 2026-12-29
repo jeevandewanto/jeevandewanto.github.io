@@ -7,7 +7,7 @@ layout: default
 {% include lang.html %}
 
 <article class="px-1">
-  <h1 class="dynamic-title">{{ page.title }}</h1>
+  {% include page-header.html title=page.title %}
   <nav class="blog-nav" aria-label="Browse posts">
     <a href="{{ '/categories/' | relative_url }}"><i class="fas fa-stream fa-fw"></i> Categories</a>
     <a href="{{ '/tags/' | relative_url }}"><i class="fas fa-tags fa-fw"></i> Tags</a>

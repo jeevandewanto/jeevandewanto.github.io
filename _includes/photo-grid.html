@@ -1,0 +1,16 @@
+{% comment %} The line break after "<img" keeps the theme from adding its own link classes. {% endcomment %}
+{% assign mail = site.social.email | split: '@' %}
+<p class="photo-note">
+  © {{ site.social.name }}. Please <a href="javascript:location.href = 'mailto:' + ['{{ mail[0] }}','{{ mail[1] }}'].join('@')">contact me</a> before using any of these photos.
+</p>
+<div class="photo-grid">
+  {% for p in site.data.photos %}
+    <figure>
+      <a href="{{ '/assets/img/photos/' | append: p.file | relative_url }}" class="popup">
+        <img
+          src="{{ '/assets/img/photos/small/' | append: p.file | relative_url }}" alt="{{ p.alt }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy">
+      </a>
+      <figcaption>{{ p.place }}</figcaption>
+    </figure>
+  {% endfor %}
+</div>

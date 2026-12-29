@@ -2,6 +2,7 @@
 layout: page
 title: CV
 icon: fas fa-id-card
+header: cv.jpg
 order: 3
 # The content comes from _data/cv.yml and _data/profile.yml.
 ---

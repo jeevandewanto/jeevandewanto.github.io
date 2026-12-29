@@ -81,4 +81,17 @@ layout: default
       {% endfor %}
     </ul>
   </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Photos</h2>
+      <a href="{{ '/photos/' | relative_url }}">All photos</a>
+    </div>
+    <a class="photo-row" href="{{ '/photos/' | relative_url }}">
+      {% assign picks = site.data.photos | where: 'home', true %}
+      {% for p in picks limit: 3 %}
+        <img src="{{ '/assets/img/photos/small/' | append: p.file | relative_url }}" alt="{{ p.alt }}" loading="lazy">
+      {% endfor %}
+    </a>
+  </section>
 </article>

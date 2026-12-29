@@ -1,0 +1,7 @@
+{% if page.header %}
+<header class="page-header" style="background-image: linear-gradient(90deg, rgb(27 20 15 / 72%), rgb(27 20 15 / 38%) 40%, rgb(27 20 15 / 5%) 75%), url('{{ '/assets/img/headers/' | append: page.header | relative_url }}')">
+  <h1>{{ include.title }}</h1>
+</header>
+{% else %}
+<h1 class="dynamic-title">{{ include.title }}</h1>
+{% endif %}

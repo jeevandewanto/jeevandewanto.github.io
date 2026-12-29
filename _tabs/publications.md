@@ -2,6 +2,7 @@
 layout: page
 title: Publications & Talks
 icon: fas fa-file-alt
+header: publications.jpg
 order: 2
 # The list comes from _data/works.yml.
 ---

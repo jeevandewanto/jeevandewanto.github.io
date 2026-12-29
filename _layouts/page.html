@@ -13,11 +13,10 @@ layout: default
   {% if page.layout == 'page' or page.collection == 'tabs' or page.show_title %}
     {% assign tab_key = page.title | downcase %}
     {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
-    <h1 class="dynamic-title">
-      {{ title }}
-    </h1>
+    {% include page-header.html title=title %}
     <div class="content page-content">
       {{ content }}
+      {% if page.photo_grid %}{% include photo-grid.html %}{% endif %}
     </div>
   {% else %}
     {{ content }}

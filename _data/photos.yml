@@ -1,0 +1,150 @@
+# Pictures on /photos/, in this order: the first half fills the left column, the rest the right.
+# Put the full picture in assets/img/photos/ and a 900-pixel-wide copy with the same name in
+# assets/img/photos/small/. `home: true` shows it on Home (the first three).
+
+- file: kawaguchiko.jpg
+  place: Lake Kawaguchi, Japan
+  alt: Hotels along a lake below a hillside in autumn colours
+  width: 900
+  height: 675
+
+- file: goa-sunset.jpg
+  place: Goa, India
+  alt: Sunset over the sea, with a wave reaching the sand
+  width: 900
+  height: 1199
+  home: true
+
+- file: torii.jpg
+  place: Meiji Jingu, Tokyo
+  alt: Wooden torii gate with golden crests, seen from below
+  width: 900
+  height: 676
+
+- file: trains.jpg
+  place: Ochanomizu, Tokyo
+  alt: Red subway train crossing a river below a yellow train
+  width: 900
+  height: 1199
+
+- file: moon-night.jpg
+  place: Chofu, Tokyo
+  alt: Moon behind thin clouds above a city at night
+  width: 900
+  height: 676
+
+- file: snowmen.jpg
+  place: UEC campus, Tokyo
+  alt: Three snowmen in front of a campus building
+  width: 900
+  height: 676
+
+- file: sakura.jpg
+  place: UEC campus, Tokyo
+  alt: White cherry blossoms on a branch
+  width: 900
+  height: 1200
+
+- file: hangzhou-station.jpg
+  place: Hangzhou, China
+  alt: Crowded waiting hall of a railway station
+  width: 900
+  height: 676
+
+- file: beach-umbrellas.jpg
+  place: Goa, India
+  alt: Red umbrellas and sunbeds on a beach
+  width: 900
+  height: 1199
+
+- file: shanghai-night.jpg
+  place: Shanghai, China
+  alt: Skyline with towers lit in red and blue at night
+  width: 900
+  height: 676
+
+- file: shanghai-window.jpg
+  place: Shanghai, China
+  alt: City skyline above a rusty painted wall
+  width: 900
+  height: 1199
+
+- file: buoys.jpg
+  place: Yokohama, Japan
+  alt: Curved line of yellow buoys on calm water
+  width: 900
+  height: 676
+
+- file: fuji-reeds.jpg
+  place: Mt. Fuji, Japan
+  alt: Mt. Fuji behind reeds and red maple leaves
+  width: 900
+  height: 1199
+  home: true
+
+- file: merbabu.jpg
+  place: Mt. Merbabu, Indonesia
+  alt: Green ridge above the clouds
+  width: 900
+  height: 676
+
+- file: changi.jpg
+  place: Changi Airport, Singapore
+  alt: Indoor waterfall and garden with a train passing
+  width: 900
+  height: 1199
+
+- file: shanghai-post.jpg
+  place: Shanghai, China
+  alt: Lit clock tower and bridge by a river at night
+  width: 900
+  height: 675
+
+- file: merapi.jpg
+  place: Mt. Merapi, Indonesia
+  alt: Mt. Merapi in morning haze behind green hills
+  width: 900
+  height: 1199
+  home: true
+
+- file: temple-friend.jpg
+  place: Shoshazan, Himeji
+  alt: Friend sitting on the wooden veranda of a temple
+  width: 900
+  height: 676
+
+- file: campus-snow.jpg
+  place: UEC campus, Tokyo
+  alt: Snow around the campus hall and pond
+  width: 900
+  height: 676
+
+- file: goa-bridge.jpg
+  place: Goa, India
+  alt: Traffic on a bridge over a wide river with boats
+  width: 900
+  height: 1199
+
+- file: museum.jpg
+  place: Shoshazan, Himeji
+  alt: Silhouette of a visitor in front of lit museum cases
+  width: 900
+  height: 676
+
+- file: himeji.jpg
+  place: Himeji Castle, Japan
+  alt: Castle courtyard and tiled walls above the city
+  width: 900
+  height: 1199
+
+- file: beach-fishing.jpg
+  place: Goa, India
+  alt: Two people fishing from a sandy beach
+  width: 900
+  height: 676
+
+- file: hill.jpg
+  place: Tamagawa, Chofu
+  alt: Person with a red cap on a green hill under a blue sky
+  width: 900
+  height: 1200
