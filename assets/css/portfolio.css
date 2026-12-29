@@ -158,3 +158,73 @@ main .page-content p, main .page-content li, .portfolio-home p { line-height: 1.
   .portfolio-home .banner-title { max-width: none; color: #fff; font-size: 1.6rem; }
   .portfolio-home .banner-subtitle { max-width: none; color: #e8e0d6; }
 }
+
+/* Coffee accents. The page stays white or dark grey; only links, menu, buttons and lines are brown.
+   Each colour set appears twice: for the system setting and for the light/dark switch. */
+@media (prefers-color-scheme: light) { :root:not([data-bs-theme]) {
+  --link-color: #8a4b1c;
+  --link-underline-color: #8a4b1c55;
+  --toc-highlight: #8a4b1c;
+  --sidebar-bg: #f7f7f7;
+  --sidebar-hover-bg: #f1e8df;
+  --sidebar-active-color: #8a4b1c;
+  --tag-hover: #f1e8df;
+  --checkbox-checked-color: #8a4b1c;
+  --btn-share-hover-color: #8a4b1c;
+  --accent-line: #c9a88a;
+  --accent-solid: #7a4119;
+  --accent-on-solid: #ffffff;
+} }
+:root[data-bs-theme=light] {
+  --link-color: #8a4b1c;
+  --link-underline-color: #8a4b1c55;
+  --toc-highlight: #8a4b1c;
+  --sidebar-bg: #f7f7f7;
+  --sidebar-hover-bg: #f1e8df;
+  --sidebar-active-color: #8a4b1c;
+  --tag-hover: #f1e8df;
+  --checkbox-checked-color: #8a4b1c;
+  --btn-share-hover-color: #8a4b1c;
+  --accent-line: #c9a88a;
+  --accent-solid: #7a4119;
+  --accent-on-solid: #ffffff;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-bs-theme]) {
+  --link-color: #dba36a;
+  --link-underline-color: #dba36a55;
+  --toc-highlight: #dba36a;
+  --sidebar-bg: #1e1e1e;
+  --sidebar-hover-bg: #332a22;
+  --sidebar-active-color: #dba36a;
+  --tag-hover: #332a22;
+  --checkbox-checked-color: #dba36a;
+  --btn-share-hover-color: #dba36a;
+  --accent-line: #7d5f43;
+  --accent-solid: #dba36a;
+  --accent-on-solid: #1b1815;
+} }
+:root[data-bs-theme=dark] {
+  --link-color: #dba36a;
+  --link-underline-color: #dba36a55;
+  --toc-highlight: #dba36a;
+  --sidebar-bg: #1e1e1e;
+  --sidebar-hover-bg: #332a22;
+  --sidebar-active-color: #dba36a;
+  --tag-hover: #332a22;
+  --checkbox-checked-color: #dba36a;
+  --btn-share-hover-color: #dba36a;
+  --accent-line: #7d5f43;
+  --accent-solid: #dba36a;
+  --accent-on-solid: #1b1815;
+}
+
+main .page-content h2 { border-bottom-color: var(--accent-line); }
+.page-content .work-list { border-left-color: var(--accent-line); }
+#sidebar .nav-item.active .nav-link i, #sidebar .nav-item.active .nav-link span { color: var(--link-color) !important; opacity: 1; }
+#sidebar .sidebar-bottom a:hover, #sidebar .sidebar-bottom button:hover { color: var(--link-color) !important; }
+
+#sidebar .nav-item.active .nav-link { background-color: var(--accent-solid) !important; }
+#sidebar .nav-item.active .nav-link i, #sidebar .nav-item.active .nav-link span { color: var(--accent-on-solid) !important; }
+#sidebar .sidebar-bottom a, #sidebar .sidebar-bottom button { color: var(--link-color) !important; }
+.post-tag, .post-tag.btn { border-color: var(--accent-line) !important; color: var(--link-color) !important; }
+.post-tag:hover { background: var(--accent-solid) !important; color: var(--accent-on-solid) !important; }
