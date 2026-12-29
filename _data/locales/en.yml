@@ -1,0 +1,8 @@
+# Page names for the browser tab and Google. The theme has no names for our own pages,
+# so every page in _tabs/ needs a line here: its title in lowercase, then the title itself.
+tabs:
+  research: Research
+  publications & talks: Publications & Talks
+  cv: CV
+  blog: Blog
+  about me: About Me
