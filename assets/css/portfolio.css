@@ -123,3 +123,38 @@ main .content, .portfolio-home { line-height: 1.6; }
 main .page-content p, main .page-content li, .portfolio-home p { line-height: 1.6; }
 .work-item, main .page-content .work-item, .cv-entry, main .page-content .cv-entry li { line-height: 1.45; }
 .work-title, .cv-title { margin-bottom: 0.15rem; }
+
+/* Banner on Home: the site name sits in the empty part of the photo */
+.home-banner {
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 4;
+  margin: 0.5rem 0 1.75rem;
+  padding: 1.1rem 1.5rem;
+  border-radius: 0.5rem;
+  background:
+    linear-gradient(90deg, rgb(255 255 255 / 60%), rgb(255 255 255 / 0%) 45%),
+    url('../img/home/banner.jpg') 50% 40% / cover;
+}
+.portfolio-home .banner-title {
+  max-width: 14rem;
+  margin: 0 0 0.35rem;
+  color: #2b241d;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.portfolio-home .banner-subtitle { max-width: 16.5rem; margin: 0; color: #4a3f35; line-height: 1.35; text-wrap: balance; }
+
+@media (max-width: 575px) {
+  .home-banner {
+    aspect-ratio: 1.55;
+    margin-top: 0;
+    padding: 1rem;
+    background:
+      linear-gradient(0deg, rgb(20 15 12 / 88%) 8%, rgb(20 15 12 / 55%) 42%, rgb(20 15 12 / 0%) 70%),
+      url('../img/home/banner.jpg') 92% 72% / auto 128%;
+  }
+  .portfolio-home .banner-title { max-width: none; color: #fff; font-size: 1.6rem; }
+  .portfolio-home .banner-subtitle { max-width: none; color: #e8e0d6; }
+}

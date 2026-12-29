@@ -23,3 +23,6 @@ links:
   - name: LinkedIn
     icon: fab fa-linkedin
     url: https://www.linkedin.com/in/gamaliel-jeevan-d-75b425106/
+
+# The line under the site name on the Home banner.
+banner_subtitle: Grains, fluids and everything in between

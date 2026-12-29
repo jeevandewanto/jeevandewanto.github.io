@@ -7,6 +7,13 @@ layout: default
 {% assign p = site.data.profile %}
 
 <article class="portfolio-home px-1">
+  <div class="home-banner">
+    <div>
+      <p class="banner-title">{{ site.title }}</p>
+      <p class="banner-subtitle">{{ p.banner_subtitle }}</p>
+    </div>
+  </div>
+
   <header class="intro">
     <div class="intro-photo">
       <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="180" height="225">
