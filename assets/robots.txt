@@ -1,0 +1,10 @@
+---
+permalink: /robots.txt
+# Replaces the theme's robots.txt, to give the address of sitemap_index.xml.
+---
+
+User-agent: *
+
+Disallow: /norobots/
+
+Sitemap: {{ '/sitemap_index.xml' | absolute_url }}
